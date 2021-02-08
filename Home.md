@@ -1,5 +1,5 @@
 # How-to (in construction)
-## How to manage roles
+## [[How to manage roles]]
 ## How to change the diagram display
 ## How to create or modify a library stored on the GLPI repository
 ## How to link a library element to a GLPI table
