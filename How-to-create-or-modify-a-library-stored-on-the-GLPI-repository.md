@@ -29,10 +29,11 @@ So, your library will be saved in a GLPI table, with other configuration paramet
 A new window opens, displaying all the library shapes
 
 7.You must assign a unique name to your new shape, by clicking on the greyed title at the bottom of the shape.  
-In this window, you can also move your shape in your preferred sequence, by dragging and dropping the shape as you want, or you can even delete it by clicking on the "X" sign  
+   In this window, you can also move your shape in your preferred sequence, by dragging and dropping the shape as you want, or you can even delete it by clicking on the "X" sign  
 [[https://github.com/ericferon/glpi-archimap/blob/master/Archimap-screenshot10.png|alt=Add title]]  
 
-8. Fill in a unique name among the library's shapes and click "OK"
+8. Fill in a unique name among the library's shapes and click "OK"  
+[[https://github.com/ericferon/glpi-archimap/blob/master/Archimap-screenshot10.png|alt=Add title]]  
 
 9. Click "Save" to close the library shapes window.
 
