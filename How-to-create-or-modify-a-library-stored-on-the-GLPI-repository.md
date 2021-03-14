@@ -6,6 +6,11 @@
 [[https://github.com/ericferon/glpi-archimap/blob/master/Archimap-screenshot03.png|alt=Drawing Pane]]
 
 ## Steps
+* Create a new library or modify an existing one
+
+Make your choice at the bottom of the side panel : 
+
+[[https://github.com/ericferon/glpi-archimap/blob/master/Archimap-screenshot04.png|alt=Choose Create library or Modify library]]
 
 
 ## Post-condition
