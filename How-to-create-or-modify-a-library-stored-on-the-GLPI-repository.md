@@ -12,10 +12,12 @@
 
    [[https://github.com/ericferon/glpi-archimap/blob/master/Archimap-screenshot04.png|alt=Choose Create library or Open library from]]
 
-* Select the "Repository" option.
-So, your library will be saved in a GLPI table, with other configuration parameters
+* Select the "Central Repository" option.  
+So, your library will be saved in a GLPI table, with other configuration parameters, and it will be loaded automatically in the side panel for every user.
 [[https://github.com/ericferon/glpi-archimap/blob/master/Archimap-screenshot05.png|alt=Choose Repository option]]
 
+* For a library creation, fill in the library's name that will appear in the side panel, then click "Save"
+[[https://github.com/ericferon/glpi-archimap/blob/master/Archimap-screenshot06.png|alt=Choose library name]]
 
 
 ## Post-condition
