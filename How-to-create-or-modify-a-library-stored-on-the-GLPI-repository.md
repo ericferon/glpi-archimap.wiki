@@ -1,10 +1,9 @@
-Pre-condition
-You have the admin role (see )
-Your display shows the drawing pane : 
+## Pre-condition
+You have the admin role (see [[How to manage roles]])
+Your display shows the drawing pane : you have clicked on "[Drawing Pane](../Archimap-screenshot03.png)"
+
+## Steps
 
 
-Steps
-
-
-Post-condition
+## Post-condition
 You have created or modified your library of graphical shapes
