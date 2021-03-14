@@ -22,7 +22,8 @@ So, your library will be saved in a GLPI table, with other configuration paramet
 [[https://github.com/ericferon/glpi-archimap/blob/master/Archimap-screenshot07.png|alt=Select library name]]
 
 * Add a shape to the library : select one shape on the drawing pane and click on the "plus" sign of the library's header  
-[[https://github.com/ericferon/glpi-archimap/blob/master/Archimap-screenshot08.png|alt=Add shape]]
+[[https://github.com/ericferon/glpi-archimap/blob/master/Archimap-screenshot08.png|alt=Add shape]]  
+You can move your shape in your preferred sequence by clicking on the "pen" on the right of the "plus" sign.
 
 ## Post-conditions
 You have created or modified your library of graphical shapes
