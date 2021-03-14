@@ -13,19 +13,24 @@ If the menu "Link to repository" doesn't appear, you have probably not assigned 
 [[https://github.com/ericferon/glpi-archimap/blob/master/Archimap-screenshot13.png|alt=Fill form 1]]  
 [[https://github.com/ericferon/glpi-archimap/blob/master/Archimap-screenshot14.png|alt=Fill form 2]]  
 [[https://github.com/ericferon/glpi-archimap/blob/master/Archimap-screenshot15.png|alt=Fill form 3]]  
-  * __Stencil id__ : a default value is proposed by the system, based on the shape's unique name. You shouldn't change it !
-  * __Access type__ : currently, only "Local, via SQL" is available
-  * __Main table__ : you enter the name of the asset's table name
-  * __Main table columns__ : you enter a comma-separated list of the fields that the "autocomplete" function must search on  
-   The fields are not limited to the main table : they may belong to joined tables, with the right table prefix
-  * __Join criteria__ : 
-  * __Join columns__ : 
-  * __Selection criteria__ : 
-  * __Sort criteria__ : 
-  * __Display as__ : 
-  * __CSS Class__ : 
-  * __Class__ : 
-  * __Link__ ; 
+  * __Stencil id__ _(mandatory)_ : a default value is proposed by the system, based on the shape's unique name. You shouldn't change it !
+  * __Access type__ _(mandatory)_ : currently, only "Local, via SQL" is available
+  * __Main table__ _(mandatory)_ : you enter the name of the asset's table name
+  * __Main table columns__ _(mandatory)_ : you enter a comma-separated list of the fields that the "autocomplete" function must search on.  
+   The fields are not limited to the main table : they may belong to joined tables, with the right table prefix.  
+   You may add an "as" alias if you want to distinguish (some of) them from other joined columns (hereafter) with a name that you can use in the "Display as" or "CSS Class" hereafter.
+  * __Join criteria__ _(optional)_ : if you have foreign key(s) in your main table, you can enter here the (left) join statement(s).  
+   The fields that you want to use from these joined table(s) can be mentioned either in the "Main table columns", either in the "Join columns" hereafter.
+  * __Join columns__ _(optional)_ : a comma-separated list of columns from the main or joined tables.  
+   The column names will typically be prefixed with the table name where they come from ("table.column" notation) and an alias can be assigned to them ("as" notation).  
+   These columns will not be used in the search, but well for displaying the search _results_ (in "Display as").  
+   They can also be used in composing the "CSS Class" names.
+  * __Selection criteria__ _(optional)_ : You can enter here a selection criteria expressed as an SQL WHERE clause (without the WHERE)
+  * __Sort criteria__ _(optional)_ : 
+  * __Display as__ _(optional)_ : 
+  * __CSS Class__ _(optional)_ : 
+  * __Class__ _(optional)_ : 
+  * __Link__ _(optional)_ ; 
 
 
 ## Post-conditions
