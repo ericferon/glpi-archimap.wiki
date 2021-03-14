@@ -8,9 +8,14 @@
 ## Steps
 * Create a new library or modify an existing one
 
-Make your choice at the bottom of the side panel : 
+   Make your choice at the bottom of the side panel : 
 
-[[https://github.com/ericferon/glpi-archimap/blob/master/Archimap-screenshot04.png|alt=Choose Create library or Modify library]]
+   [[https://github.com/ericferon/glpi-archimap/blob/master/Archimap-screenshot04.png|alt=Choose Create library or Open library from]]
+
+* Select the "Repository" option.
+So, your library will be saved in a GLPI table, with other configuration parameters
+[[https://github.com/ericferon/glpi-archimap/blob/master/Archimap-screenshot05.png|alt=Choose Repository option]]
+
 
 
 ## Post-condition
