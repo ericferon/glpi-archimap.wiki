@@ -23,5 +23,6 @@ So, your library will be saved in a GLPI table, with other configuration paramet
 
 * Add a shape to the library : select one shape on the drawing pane and click on the "plus" sign of the library's header  
 [[https://github.com/ericferon/glpi-archimap/blob/master/Archimap-screenshot08.png|alt=Add shape]]
+
 ## Post-condition
 You have created or modified your library of graphical shapes
