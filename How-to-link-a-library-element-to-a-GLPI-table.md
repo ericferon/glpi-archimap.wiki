@@ -33,9 +33,15 @@ If the menu "Link to repository" doesn't appear, you have probably not assigned 
    When this "Display as" field is filled in, the field is interpreted, instantiated with search result values and displayed just after the default display explained here above.  
    This field is a sequence of tokens separated by a + sign (concatenation sign).  
    Each token is : 
-   * either an unambiguous column name or an alias mentioned in the fields "Main table columns" or "Join columns" (advice : use aliases)
-   * either a character string between single quotes  
-  * __CSS Class__ _(optional)_ : this field specifies how CSS class names will be added to the shape. The shape can then change its appearance, depending on how styles have been associated to the CSS class (see)
+      * either an unambiguous column name or an alias mentioned in the fields "Main table columns" or "Join columns" (advice : use aliases)
+      * either a character string between single quotes  
+  * __CSS Class__ _(optional)_ : this field specifies how one or more CSS class names will be added to the shape. The shape can then change its appearance, depending on how styles have been associated to the CSS class(es) (see [[How to change the appearance of a library element according to its custom properties]]).  
+   The field is interpreted, instantiated with search result values and added to the HTML shape's style. After instantiation, this field must produce a semicolon-separated list of CSS class names (or only one CSS class name without semicolon).
+   Like "Display as", this field is a sequence of tokens separated by a + sign (concatenation sign).  
+   Each token is : 
+      * either an unambiguous column name or an alias mentioned in the fields "Main table columns" or "Join columns" (advice : use aliases)
+      * either a character string between single quotes.  
+   Do not forget to include semicolon(s) in these character strings, if you specify several CSS class names. 
   * __Class__ _(optional)_ : 
   * __Link__ _(optional)_ ; 
 
