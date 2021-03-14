@@ -35,7 +35,7 @@ A new window opens, displaying all the library shapes
 8. Fill in a unique name among the library's shapes and click "OK"  
 [[https://github.com/ericferon/glpi-archimap/blob/master/Archimap-screenshot11.png|alt=Fill in title]]  
 
-9. Click "Save" to close the library shapes window.
+9. Click "Save" to close the library shapes window of step 7.
 
 ## Post-conditions
 You have created or modified your library of graphical shapes
