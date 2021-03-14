@@ -1,6 +1,7 @@
 ## Pre-condition
-You have the admin role (see [[How to manage roles]])
-Your display shows the drawing pane : you have clicked on "[Drawing Pane](../Archimap-screenshot03.png)"
+You have the admin role (see [[How to manage roles]]).
+
+Your display shows the drawing pane : you have clicked on "[Drawing Pane](../blob/masterArchimap-screenshot03.png)"
 
 ## Steps
 
