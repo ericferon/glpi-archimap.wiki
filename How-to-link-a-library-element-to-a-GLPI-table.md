@@ -18,7 +18,8 @@ If the menu "Link to repository" doesn't appear, you have probably not assigned 
   * __Main table__ _(mandatory)_ : you enter the name of the asset's table name
   * __Main table columns__ _(mandatory)_ : you enter a comma-separated list of the fields that the "autocomplete" function must search on.  
    The fields are not limited to the main table : they may belong to joined tables, with the right table prefix.  
-   You may add an "as" alias if you want to distinguish (some of) them from other joined columns (hereafter) with a name that you can use in the "Display as" or "CSS Class" hereafter.
+   You may add an "as" alias if you want to distinguish (some of) them from other joined columns (hereafter) with a name that you can use in the "Display as" or "CSS Class" hereafter.  
+   The first column name in this list is considered as the main asset identifier, from a user perspective, and will always be displayed in the search results.  
   * __Join criteria__ _(optional)_ : if you have foreign key(s) in your main table, you can enter here the (left) join statement(s).  
    The fields that you want to use from these joined table(s) can be mentioned either in the "Main table columns", either in the "Join columns" hereafter.
   * __Join columns__ _(optional)_ : a comma-separated list of columns from the main or joined tables.  
@@ -26,9 +27,15 @@ If the menu "Link to repository" doesn't appear, you have probably not assigned 
    These columns will not be used in the search, but well for displaying the search _results_ (in "Display as").  
    They can also be used in composing the "CSS Class" names.
   * __Selection criteria__ _(optional)_ : You can enter here a selection criteria expressed as an SQL WHERE clause (without the WHERE)
-  * __Sort criteria__ _(optional)_ : 
-  * __Display as__ _(optional)_ : 
-  * __CSS Class__ _(optional)_ : 
+  * __Sort criteria__ _(optional)_ : A comma-separated list of fields to be used in an SQL ORDER BY clause (without the ORDER BY).  
+  * __Display as__ _(optional)_ : this field specifies how the search results will be displayed for selection by a user.  
+   The first column mentioned in the "Main table columns" is always displayed (even when this "Display as" field is empty), because it is considered as the main asset identifier, from a user perspective. It's typically the name of the asset.  
+   When this "Display as" field is filled in, the field is interpreted, instantiated with search result values and displayed just after the default display explained here above.  
+   This field is a sequence of tokens separated by a + sign (concatenation sign).  
+   Each token is : 
+   * either an unambiguous column name or an alias mentioned in the fields "Main table columns" or "Join columns" (advice : use aliases)
+   * either a character string between single quotes  
+  * __CSS Class__ _(optional)_ : this field specifies how CSS class names will be added to the shape. The shape can then change its appearance, depending on how styles have been associated to the CSS class (see)
   * __Class__ _(optional)_ : 
   * __Link__ _(optional)_ ; 
 
