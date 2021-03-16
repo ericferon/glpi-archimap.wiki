@@ -16,7 +16,7 @@
    [[https://github.com/ericferon/glpi-archimap/blob/master/Archimap-screenshot22.png|alt=Display CSSclass list]]  
 
 4. The shape, at the top of the window, changes its appearance if a style is already assigned to this CSS Class name, to reflect the style.  
-   Each aspect, below the combo box, is positioned on the current value.  
+   Each aspect, below the combo box, is positioned on the current value.(see screenshot of list number 2.)  
    [[https://github.com/ericferon/glpi-archimap/blob/master/Archimap-screenshot23.png|alt=Display CSSclass appearance]]  
 
 ## Post-conditions
