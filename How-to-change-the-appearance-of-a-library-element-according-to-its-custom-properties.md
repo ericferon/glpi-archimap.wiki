@@ -12,11 +12,11 @@
 2. A new window opens, showing the shape with a combo box containing the first of a list of all possible CSS Class names : 
    [[https://github.com/ericferon/glpi-archimap/blob/master/Archimap-screenshot21.png|alt=Window CSSclass]]  
 
-3. Select a CSS Class name in the list
+3. Select a CSS Class name in the list  
    [[https://github.com/ericferon/glpi-archimap/blob/master/Archimap-screenshot22.png|alt=Display CSSclass list]]  
 
 4. The shape, at the top of the window, changes its appearance if a style is already assigned to this CSS Class name, to reflect the style.  
-   Each aspect, below the combo box, is positioned on the current value.(see screenshot of list number 2.)  
+   Each aspect, below the combo box, is positioned on the current value.    
    [[https://github.com/ericferon/glpi-archimap/blob/master/Archimap-screenshot23.png|alt=Display CSSclass appearance]]  
 
 ## Post-conditions
