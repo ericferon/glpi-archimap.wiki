@@ -13,7 +13,7 @@ If the menu "Link to repository" doesn't appear, you have probably not assigned 
 [[https://github.com/ericferon/glpi-archimap/blob/master/Archimap-screenshot13.png|alt=Fill form 1]]  
 [[https://github.com/ericferon/glpi-archimap/blob/master/Archimap-screenshot14.png|alt=Fill form 2]]  
 [[https://github.com/ericferon/glpi-archimap/blob/master/Archimap-screenshot15.png|alt=Fill form 3]]  
-  * __Stencil id__ _(mandatory)_ : a default value is proposed by the system, based on the shape's unique name. You shouldn't change it !
+  * __Stencil id__ _(mandatory)_ : you must choose a shape's unique name among all libraries. Once saved, you shouldn't change it !
   * __Access type__ _(mandatory)_ : currently, only "Local, via SQL" is available
   * __Main table__ _(mandatory)_ : you enter the name of the asset's table name
   * __Main table columns__ _(mandatory)_ : you enter a comma-separated list of the fields that the "autocomplete" function must search on.  
