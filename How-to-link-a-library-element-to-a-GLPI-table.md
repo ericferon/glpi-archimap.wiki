@@ -42,8 +42,12 @@ If the menu "Link to repository" doesn't appear, you have probably not assigned 
       * either an unambiguous column name or an alias mentioned in the fields "Main table columns" or "Join columns" (advice : use aliases)
       * either a character string between single quotes.  
    Do not forget to include semicolon(s) in these character strings, if you specify several CSS class names. 
-  * __Class__ _(optional)_ : 
-  * __Link__ _(optional)_ ; 
+  * __Object Class__ _(required)_ : this is the name of the PHP class used by GLPI to manage the asset. You find it in the source code, either in the directory 'inc' for GLPI core assets, either in the directory 'plugins/_pluginname_/inc' for plugins assets, in a file whose name is ending by '.class.php'.
+  * __Link__ _(optional)_ :  you may define here an hyperlink to another GLPI screen or another application. You define this hyperlink with a sequence of tokens separated by a + sign, in the same way as the 'Display as' field.
+  * __SQL statement__ : this field shows you the SQL statement that will be executed on the GLPI database, based on the fields 'Main table', 'Main table columns', 'Join criteria', 'Join columns', 'Selection criteria' and 'Sort criteria' that you have filled in
+  * __SQL results__ : this table shows you the 5 first results of the SQL statement
+
+3. Click 'Save' or 'Cancel'
 
 
 ## Post-conditions
