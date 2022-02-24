@@ -20,5 +20,8 @@
    Each aspect, below the combo box, is positioned on the current value.    
    [[https://github.com/ericferon/glpi-archimap/blob/master/Archimap-screenshot23.png|alt=Display CSSclass appearance]]  
 
+5. You can select or deselect an aspect of the style, and choose the aspect.
+   When an aspect is selected, it will be added to the style or it will modify the style accordingly, and the chosen value will impact all the shapes on all the diagrams with this CSS Class name.
+   When an aspect is deselected, it will be removed from the style.
 ## Post-conditions
 * You have linked a CSS Class name to a change of the shape's appearance
