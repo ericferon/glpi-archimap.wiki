@@ -11,4 +11,4 @@ Step 3 : change the appearance of a library element according to its custom prop
 ## [[How to create or modify a library stored on the GLPI repository]]
 ## [[How to link a library element to a GLPI table]]
 ## [[How to change the appearance of a library element according to its custom properties]]
-## [How to ](https://github.com/ericferon/glpi-archimap/wiki/How-to-migrate-your-current-styles-from-archimap.xml-to-the-GLPI-repository)
+## [How to migrate your current styles from archimap.xml to the GLPI repository](https://github.com/ericferon/glpi-archimap/wiki/How-to-migrate-your-current-styles-from-archimap.xml-to-the-GLPI-repository)
