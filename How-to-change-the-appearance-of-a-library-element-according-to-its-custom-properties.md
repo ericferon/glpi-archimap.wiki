@@ -1,4 +1,3 @@
-## This is not yet released !!!
 ## Pre-conditions
 
 * You are creating or modifying a library (see [[How to create or modify a library stored on the GLPI repository]])  
